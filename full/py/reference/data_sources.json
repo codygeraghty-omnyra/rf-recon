@@ -1,0 +1,375 @@
+{
+ "_about": "Open and crowd data sources for DAStastic: what each needs, costs and allows. Checked on the providers' own pages 2026-10-28; the map, terrain, address-search, building-outline and radar services 2026-11-02 (header-only or anonymous requests; no sign-ups). 'updater' names the Data & updates sources it covers; 'keys' the settings it needs; 'status' says whether DAStastic uses it. A source added or re-checked since then has its own date and page in reference/data_desk.json (terms_checked): the desk's terms research re-read most of the catalogue on 2026-11-28.",
+ "sources": [
+  {
+   "name": "RadioReference web service",
+   "url": "https://www.radioreference.com",
+   "what": "Trunked systems, sites, talk groups",
+   "key": "App key (free on approval) plus a Premium subscription for every user",
+   "signup": "https://www.radioreference.com/account/api/apply",
+   "cost": "Premium $30/year ($15 for 6 months, $60 for 2 years); dashboards need a paid licence (price not stated)",
+   "area": "By county; callsign radius under 3 mi",
+   "terms": "Terms of Service: any use \"other than for private, personal, non-commercial viewing purposes is strictly prohibited\" without a licence (section 8), machine learning and AI included (section 9); the web service runs on each user's own Premium login, never one hard-coded into an app (terms and web service wiki, read 2026-11-28). The free key is for radio-programming tools only",
+   "status": "Not added: needs Premium and a paid licence. DAStastic links to it instead."
+  },
+  {
+   "name": "OpenSky Network (ADS-B)",
+   "url": "https://opensky-network.org",
+   "what": "Live aircraft positions",
+   "key": "Free account (OAuth2 client)",
+   "signup": "https://opensky-network.org",
+   "cost": "Free for non-profit research",
+   "area": "Yes (box)",
+   "terms": "API documentation: live data \"for research and non-commerical purposes\", commercial use through OpenSky's contact address, and \"we may block AWS and other hyperscalers due to generalized abuse from these IPs\" (read 2026-11-28; the terms-of-use page refused automated reads on 11/8 and 11/28). Any automated or live use needs a written licence",
+   "status": "Not added: needs OpenSky's written licence first"
+  },
+  {
+   "name": "aisstream.io (AIS)",
+   "url": "https://aisstream.io",
+   "what": "Live ship positions",
+   "key": "Free key (sign in with GitHub)",
+   "signup": "https://aisstream.io",
+   "cost": "Free",
+   "area": "Yes (box, live stream only)",
+   "terms": "No terms published: the owner's only statement is a 2023 GitHub reply, \"We currently have no restrictions on the use of aisstream.io\", with \"no SLA or guarantee of uptime\"; 2026 requests about commercial use are unanswered; up to three connections per IP and per account; no direct browser connections (aisstream.io and its issue tracker, read 2026-11-28)",
+   "status": "In DAStastic: the map's Ships (AIS, live) layer, in the personal build only (Omnyra's own copies, for the Omnyra team); streams only while the layer is on"
+  },
+  {
+   "name": "aprs.fi",
+   "url": "https://aprs.fi",
+   "what": "APRS stations",
+   "key": "Free key with an account",
+   "signup": "https://aprs.fi/",
+   "cost": "Free",
+   "area": "No (by callsign)",
+   "terms": "Apps using it must be free and public; credit and link",
+   "status": "Not added: no area search, and a private tool doesn't meet its terms"
+  },
+  {
+   "name": "beaconDB",
+   "url": "https://beacondb.net",
+   "what": "Wi-Fi / cell geolocation",
+   "key": "none",
+   "cost": "Free",
+   "area": "No (turns what you see into a position)",
+   "terms": "Calls itself a \"public domain wireless geolocation database\", but \"data dumps currently aren't available\" and no API terms are published (beacondb.net, read 2026-11-28); its server software is AGPL-3.0",
+   "status": "Not added: can't list emitters in an area yet"
+  },
+  {
+   "name": "RadioID.net",
+   "url": "https://radioid.net",
+   "what": "DMR / NXDN radio IDs",
+   "key": "none today (optional)",
+   "signup": "https://radioid.net/account/register",
+   "cost": "Free today (anonymous look-ups still work); once keys are enforced, API look-ups need a RadioID subscription (price not read)",
+   "area": "No (city / state)",
+   "terms": "API page: \"Companies and commercial products must register and obtain approval under an agreed commercial arrangement\"; \"Commercial, bulk, mirrored, scraped, or public-facing redistributions require approval\"; no mirroring, bulk export or competing directory; \"Personal keys are free for downloads\" and \"An active RadioID subscription adds API access to the same key\", with limits and key checks to come \"at a future date\" (radioid.net/api, read 2026-11-28; the full API and Data Use Policy answered with a browser check). Commercial use: needs RadioID's approval, so sold copies leave it out until it's given (research 2026-11-28; the personal build only from 2026-11-29)",
+   "status": "In DAStastic from 2026-11-03: look-ups only, from a DMR or NXDN reading's details (one ID when asked, kept 30 days); the personal build only from 2026-11-29"
+  },
+  {
+   "name": "Reverse Beacon Network",
+   "url": "https://www.reversebeacon.net",
+   "what": "CW / digital skimmer spots",
+   "key": "none",
+   "cost": "Free",
+   "area": "No (daily files, telnet)",
+   "terms": "Free for study and analysis: \"Data from the RBN are freely available for study and analysis\" (raw data page, read 2026-11-28); no commercial clause, so a sold product's use is unclear",
+   "status": "Could add (daily files)"
+  },
+  {
+   "name": "Ookla open data",
+   "url": "https://github.com/teamookla/ookla-open-data",
+   "what": "Mobile speed-test performance tiles",
+   "key": "none",
+   "cost": "Free",
+   "area": "Bulk files, quarterly",
+   "terms": "CC BY-NC-SA 4.0: non-commercial, credit Ookla",
+   "status": "Not added: CC BY-NC-SA 4.0 is non-commercial and Omnyra's own use is commercial, so it needs Ookla's commercial licence (research 2026-11-28)"
+  },
+  {
+   "name": "KiwiSDR / WebSDR lists",
+   "url": "https://kiwisdr.com",
+   "what": "Remote receivers near a site",
+   "key": "none",
+   "cost": "Free",
+   "area": "No documented feed",
+   "terms": "Not stated: WebSDR.org's list of active servers has no terms (its only licence line is the OpenStreetMap credit for its map); kiwisdr.com refused an HTTPS connection, and on 11/20 its public list sat behind an auth header, so automated reads aren't offered (read 2026-11-28)",
+   "status": "Not added: no documented list to read"
+  },
+  {
+   "name": "CellMapper",
+   "url": "https://www.cellmapper.net",
+   "what": "Crowd cell maps",
+   "key": "No API",
+   "cost": "n/a",
+   "area": "No",
+   "terms": "\"for personal use viewing only\": no \"commercial and/or business purpose\", no \"government, police, military, or similar purpose\", no mirroring; Premium \"is in no way permission to use the website or application for commercial use\" (TOS and Premium pages, read 2026-11-28)",
+   "status": "Not added: its terms allow viewing only. DAStastic links to it."
+  },
+  {
+   "name": "OpenStreetMap map tiles",
+   "url": "https://operations.osmfoundation.org/policies/tiles/",
+   "what": "The Street base map",
+   "key": "none",
+   "cost": "Free (donation-funded, best effort)",
+   "area": "Map tiles",
+   "terms": "Tile policy: light use, credit OpenStreetMap where it shows, honour caching, send the app's own User-Agent; no bulk downloads or prefetching, and \"Offline use is not permitted on tile.openstreetmap.org\"; commercial services' \"access may be withdrawn at any point\" (read 2026-11-28)",
+   "status": "In DAStastic: the Street base map"
+  },
+  {
+   "name": "USGS The National Map",
+   "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map",
+   "what": "Satellite, topo and terrain relief base maps (satellite + labels too until USGS retired it on 2026-11-16)",
+   "key": "none",
+   "cost": "Free",
+   "area": "Map tiles",
+   "terms": "US government public domain; USGS asks for credit",
+   "status": "In DAStastic: the three USGS base maps"
+  },
+  {
+   "name": "Esri World Imagery",
+   "url": "https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9",
+   "what": "Hi-res satellite base map (the ATAK map style starts on it)",
+   "key": "none",
+   "cost": "Needs an Esri licence: an ArcGIS Online subscription or Esri software, or an ArcGIS Location Platform account (2,000,000 basemap tiles a month free, then $0.15 per 1,000; location.arcgis.com/pricing, read 2026-11-28)",
+   "area": "Map tiles",
+   "terms": "Esri Master License Agreement; Esri's FAQ: \"If you do not have Esri software, you must purchase an ArcGIS Online subscription\", and Living Atlas content isn't for commercial use in an app or product without Esri's licence (April 21, 2025); ArcGIS Location Platform (E204, November 21, 2025) licenses revenue-generating apps, pay as you go; \"This layer is not intended to be used to export tiles for offline\"; credit \"Esri, Vantor, Earthstar Geographics, and the GIS User Community\" (read 2026-11-28)",
+   "status": "In DAStastic: the Satellite hi-res (Esri) base map"
+  },
+  {
+   "name": "US Census Bureau TIGERweb",
+   "url": "https://tigerweb.geo.census.gov/",
+   "what": "County and state lines",
+   "key": "none",
+   "cost": "Free",
+   "area": "Map tiles; one point query per DAS job",
+   "terms": "US government public data",
+   "status": "In DAStastic: the County + state lines layer; a DAS job's county and city (the AHJ guess)"
+  },
+  {
+   "name": "Terrain Tiles on AWS (Tilezen)",
+   "url": "https://registry.opendata.aws/terrain-tiles/",
+   "what": "Ground elevation: USGS 3DEP in the US, SRTM and others elsewhere",
+   "key": "none (no AWS account)",
+   "cost": "Free",
+   "area": "Elevation tiles",
+   "terms": "AWS open data; credit the sources in Tilezen's attribution list",
+   "status": "In DAStastic: terrain profiles and coverage estimates; tiles already fetched are kept for use with no signal"
+  },
+  {
+   "name": "Photon address search (komoot)",
+   "url": "https://photon.komoot.io/",
+   "what": "Addresses and places for the Pin box",
+   "key": "none",
+   "cost": "Free",
+   "area": "By address or place name",
+   "terms": "Public demo server: \"please be fair\"; heavy use is throttled; no availability promise; no commercial clause, so sold copies are unclear (re-read 2026-11-28). OpenStreetMap data",
+   "status": "In DAStastic: addresses in the Pin box's search"
+  },
+  {
+   "name": "Iowa Environmental Mesonet: NEXRAD",
+   "url": "https://mesonet.agron.iastate.edu/ogc/",
+   "what": "Live weather radar, refreshed every 5 minutes",
+   "key": "none",
+   "cost": "Free",
+   "area": "Map tiles",
+   "terms": "IEM's disclaimer covers the site: \"The materials found on this website are in the public domain and may be used freely by anyone for any lawful purpose\"; \"Attributing the Iowa Environmental Mesonet of Iowa State University would be appreciated\"; no rate limit stated for the tiles (disclaimer.php, read 2026-11-28)",
+   "status": "In DAStastic: the map's Weather radar (NEXRAD, live) layer"
+  },
+  {
+   "name": "NCES school and college directories (CCD, EDGE, PSS, IPEDS)",
+   "url": "https://nces.ed.gov/",
+   "what": "Public K-12 schools (Common Core of Data, placed by the EDGE school geocodes), private schools (Private School Universe Survey) and colleges (IPEDS directory) for DAS Prospects: name, address, phone, website, level and size, and each college's chief administrator and title",
+   "key": "none",
+   "cost": "Free",
+   "area": "Whole US: bulk zip files, one set per school year",
+   "terms": "US government work, public domain: \"All information contained in this file is in the public domain\" (NCES EDGE school locations item, read 2026-11-28); credit NCES; nothing that implies government endorsement",
+   "status": "In DAStastic from 2026-11-04: DAS Prospects' schools and colleges, from Data & updates' DAS prospect lists (on by default, monthly; prospects.py)"
+  },
+  {
+   "name": "CMS Care Compare hospitals and nursing homes",
+   "url": "https://data.cms.gov/provider-data/",
+   "what": "Hospitals (Hospital General Information: type, ownership, emergency services; placed at their ZIP's centre) and nursing homes (Nursing Home Provider Information: certified beds, ownership, chain, sprinklers, own coordinates) for DAS Prospects",
+   "key": "none",
+   "cost": "Free",
+   "area": "Whole US: one CSV each, the file CMS's metastore names for each release",
+   "terms": "US government work: \"Works of the U.S. Government are in the public domain, and you don't need permission to reuse them\", though \"Some datasets may have license agreements restricting the use of the data\" (so each dataset page counts: the hospital and nursing-home pages weren't re-read); \"Attempts to circumvent access controls are prohibited\"; credit appreciated, no CMS logo or endorsement wording (API FAQ v1.7, read 2026-11-28)",
+   "status": "In DAStastic from 2026-11-04: DAS Prospects' hospitals and nursing homes, from Data & updates' DAS prospect lists (on by default, monthly; prospects.py)"
+  },
+  {
+   "name": "US Census Bureau Geocoder and ZIP centroids (ZCTA)",
+   "url": "https://geocoding.geo.census.gov/geocoder/",
+   "what": "Street addresses for the address searches (one address at a time, or one batch of the same line across the states), and the centre of each ZIP Code Tabulation Area (2025 Gazetteer), which places hospitals and fire departments that have only a ZIP",
+   "key": "none",
+   "cost": "Free",
+   "area": "By address (US); the ZCTA centroids are one national file",
+   "terms": "US government work (17 U.S.C. 105): no credit required, \"Source: U.S. Census Bureau\" customary; \"ZIP Code is a trademark of the USPS\", so the areas are called ZCTAs; batches of up to 10,000 addresses; no rate limit published for single look-ups (the Census Bureau's developer terms, geocoder documentation and ZCTA page, read 2026-11-28)",
+   "status": "In DAStastic: from 2026-11-05 a search that starts with a house number and street asks the Census geocoder beside Photon (the line as typed, a copy for each state nearby, and on a pause every state in one batch request), so the typed text goes to the Census Bureau; from 2026-11-04 the ZCTA centroids, loaded with the DAS prospect lists, place CMS hospitals in DAS Prospects and fire departments in a DAS job's AHJ guess"
+  },
+  {
+   "name": "USACE National Structure Inventory (NSI)",
+   "url": "https://www.hec.usace.army.mil/confluence/nsi/technicalreferences/latest/technical-documentation",
+   "what": "One building's occupancy class, stories, square feet, foundation (basement), year built, height where lidar has it and people inside by day and night: modelled estimates",
+   "key": "none",
+   "cost": "Free",
+   "area": "A box about 120 m across around one point, never an area in bulk",
+   "terms": "US government work; \"The public version of the NSI is releasable to the general public as it removes fields that are derived from licensed data\"; it \"should be understood as a modeled national exposure inventory rather than a structure-by-structure verification dataset\"; no licence text, credit wording or commercial-use statement (NSI FAQ and technical documentation, read 2026-11-28)",
+   "status": "In DAStastic from 2026-11-04: a DAS job's Look up building (NSI) and a prospect's Check the building, asked only when pressed (nsi.py); the record is kept on the job or the prospect and shown as estimates"
+  },
+  {
+   "name": "Overture Maps places and buildings",
+   "url": "https://overturemaps.org/",
+   "what": "Places (malls, arenas, hotels, venues, casinos, airports, transit, government buildings, warehouses, parking garages) for DAS Prospects; buildings for the high-rises around each mission area and a DAS building's fallback outline and height (Microsoft's or lidar heights, shown as estimates)",
+   "key": "none (public GeoParquet on S3, read anonymously)",
+   "cost": "Free",
+   "area": "Monthly releases, read by bounding box (places for the whole US; buildings per area)",
+   "terms": "Places: \"published under the CDLA Permissive 2.0 and Apache 2.0 licenses\" (each row keeps its own), no share-alike, Foursquare's rows carry \"Copyright 2024 Foursquare Labs, Inc. All rights reserved.\"; buildings: ODbL, credit \"© OpenStreetMap contributors, Overture Maps Foundation\" and the sources (Microsoft's footprints are \"Licensed by Microsoft under the Open Database License\") (attribution page and places guide, read 2026-11-28)",
+   "status": "In DAStastic: from 2026-11-04 DAS Prospects' places and the high-rises around each mission area, from Data & updates' DAS prospect lists (on by default, monthly; tools/overture_places.py); from 2026-11-02 a DAS building's outline when OpenStreetMap has none, from extracts made ahead of time (tools/overture_extract.py, overture.py). Read with DuckDB in the server's tools Python"
+  },
+  {
+   "name": "DuckDB and its core extensions (httpfs, spatial)",
+   "url": "https://duckdb.org/",
+   "what": "The engine that reads Overture's GeoParquet for the prospect lists and the building extracts: DuckDB's wheel from PyPI in the server's tools Python, and its httpfs and spatial extensions from DuckDB's extension repository",
+   "key": "none",
+   "cost": "Free",
+   "area": "n/a (software on the server)",
+   "terms": "MIT licence (core); \"Autoloading only applies to core extensions\"; community extensions aren't vetted (DuckDB \"cannot guarantee that DuckDB community extensions are safe to use\"); spatial links GEOS statically, and \"GEOS is open source software available under the terms of GNU Lesser General Public License (LGPL)\" (DuckDB's extensions pages and libgeos.org, read 2026-11-28)",
+   "status": "In DAStastic with the Overture tools (the building extracts from 2026-11-02, the places from 2026-11-04), and on the server from 2026-11-08 (ops/setup_tools_python.py): INSTALL httpfs and spatial fetch the core extensions from DuckDB's repository unless DUCKDB_EXT names a folder that holds them; no community extensions; not in the install kit or the packs"
+  },
+  {
+   "name": "Mouser Search API",
+   "url": "https://www.mouser.com/api-hub/",
+   "what": "Online price at the quantity, stock and lead time of a part, by its exact Mouser part number",
+   "key": "Free Search API key with a Mouser account",
+   "signup": "https://www.mouser.com/api-hub/",
+   "cost": "Free (30 calls a minute, 1,000 a day: Mouser's Search API page, as a search index summarises it)",
+   "area": "By part number",
+   "terms": "Search-index excerpts only (the terms page timed out on 2026-11-28 and had refused an earlier read, 11/8): a licence \"to copy and display the Mouser Electronics Data solely on your Application\"; may not \"cache, record, pre-fetch, or otherwise store any portion of the Mouser Electronics Content\"; credit Mouser; \"You may not use the API or Mouser Electronics Data for any other purpose without Mouser Electronics's prior written consent\". Sold or hosted copies: unclear",
+   "status": "In DAStastic from 2026-11-03: online prices on a request for quote (Check online prices, and Data & updates' DAS part prices weekly for open requests), only in a copy with a Mouser key saved; kept on the request a day at most (das.ONLINE_KEEP_S), never as price history"
+  },
+  {
+   "name": "Digi-Key Product Information API",
+   "url": "https://developer.digikey.com/",
+   "what": "Online price at the quantity, stock and lead time of a part (Product Information v4, product details by part number)",
+   "key": "Free client ID and secret (a key pair) from a DigiKey organization's production app",
+   "signup": "https://developer.digikey.com/",
+   "cost": "Free (1,000 searches a day; more with a DigiKey sales manager's approval)",
+   "area": "By part number",
+   "terms": "API User Agreement: for \"your internal software application to automate and enhance your purchasing of products from DigiKey\"; may not \"distribute or disclose DigiKey Data to any third parties\" beyond that display, \"combine or integrate the API or DigiKey Data with any software, technology, services, or materials not authorized by DigiKey\", or \"use the API, DigiKey Data, or Documentation to update or create your own database of information\"; \"You must clearly and conspicuously attribute DigiKey as the source of all DigiKey Data\" (read 2026-11-28). Sold copies: only once DigiKey authorizes DAStastic",
+   "status": "In DAStastic from 2026-11-03: online prices on a request for quote, as for Mouser, only in a copy with a Digi-Key client ID and secret saved; kept a day at most, never as price history"
+  },
+  {
+   "name": "Newark / element14 / Farnell Product Search API",
+   "url": "https://partner.element14.com/",
+   "what": "Online price at the quantity, stock and lead time of a part from Newark's store (manufacturer part number search)",
+   "key": "Free API key from partner.element14.com",
+   "signup": "https://partner.element14.com/",
+   "cost": "Free (a query allowance Farnell assigns to each key; not published)",
+   "area": "By part number",
+   "terms": "API Terms of Use (version 1.1, July 2019): a licence \"to copy and display the Farnell Content solely on your Application\"; may not \"cache, record, pre-fetch, or otherwise store any portion of the Farnell Content\"; \"You must clearly and conspicuously attribute the source of all Farnell Content as received from Farnell\"; no other purpose \"without Farnell's prior written consent\" (partner.element14.com/terms, read 2026-11-28). Newark's own API terms page (read 2026-11-08) instead bars keeping cached copies longer than 48 hours. Sold or hosted copies: unclear",
+   "status": "In DAStastic from 2026-11-08: online prices on a request for quote, as for Mouser, only in a copy with a Newark (element14) key saved; kept a day at most, never as price history"
+  },
+  {
+   "name": "Arrow Pricing & Availability API",
+   "url": "https://developers.arrow.com/",
+   "what": "Online price at the quantity, stock and lead time of a part (itemservice v4 search by part number)",
+   "key": "Free login and API key on request from developers.arrow.com",
+   "signup": "https://developers.arrow.com/api/index.php/site/page?view=requestAPIKey",
+   "cost": "Free (no rate limit stated)",
+   "area": "By part number",
+   "terms": "Terms and Conditions: \"You will not maintain any cached data retrieved using the Arrow APIs for longer than forty-eight (48) hours\"; \"You will not host or provide to any third-party any material retrieved via the Arrow APIs\"; \"You will not aggregate the data from the Arrow APIs into other publicly facing/commercial APIs or data services\"; label Arrow as the source; \"Non-website use of the Arrow APIs must include a unique user identifier\" (read 2026-11-28). Sold copies: not until Arrow answers",
+   "status": "In DAStastic from 2026-11-08: online prices on a request for quote, as for Mouser, only in a copy with an Arrow login and key saved; kept a day at most, never as price history; each call sends the login, the key and the part number, no user identifier"
+  },
+  {
+   "name": "Shippo shipping rates API",
+   "url": "https://goshippo.com/",
+   "what": "UPS, FedEx and USPS parcel rates from each supplier's ship-from address to the job, for the parts' weights: the cheapest and the fastest, as an estimate on the supplier's quote (no label is bought)",
+   "key": "Shippo API token (live, or test for trying it)",
+   "signup": "https://portal.goshippo.com/api-config/api",
+   "cost": "1¢ a rate on Shippo's API Starter plan (labels 7¢ after 30 free a month; DAStastic buys none); a test token's calls are free",
+   "area": "US parcels up to 150 lb in all (more is freight, not priced)",
+   "terms": "Terms of Use unread: the page served no text to the fetcher on 2026-11-28. Read that day on Shippo's own pages: the API pricing (\"1¢/rate generation\"), the Platform Account route (\"a Shippo Account that you fully manage within your environment\") and OAuth for a customer's own account. Keeping rates on a quote and showing them to a firm's client: unclear until the terms are read",
+   "status": "In DAStastic from 2026-11-04: Estimate shipping on a request for quote (freight.py), only in a copy with a Shippo token saved; the cheapest and fastest rates kept on the supplier's quote, marked as an estimate"
+  },
+  {
+   "name": "Twilio texts and calls (the Phone window)",
+   "url": "https://www.twilio.com/",
+   "what": "Texts and calls from inside DAStastic through Omnyra's Twilio line and its registered messaging campaign; the threads and call logs are read from Twilio's own logs for the line",
+   "key": "Omnyra's Twilio API key and secret, sealed on the server (ops/phone_setup.py)",
+   "cost": "Twilio's usage fees on Omnyra's account, plus A2P 10DLC registration ($4.50 a brand and $41.50 Standard vetting, once: Twilio's Trust Hub page)",
+   "area": "n/a (the line's own numbers; texts and calls only to the server's demo list)",
+   "terms": "Terms of Service (July 16, 2026): you may not \"transfer, resell, lease, license, or otherwise make available the Services to third parties (except to make the Services available to your End Users) or offer them on a standalone basis\"; Omnyra answers for its End Users under the Acceptable Use Policy and the Messaging Policy (April 13, 2026), which says software used by customers \"must require those End Users and customers to obtain prior express written consent from any downstream users of your software application or service\"; texts in a customer's name need that customer's own registered brand (the ISV onboarding guide) (read 2026-11-28)",
+   "status": "In DAStastic from 2026-11-08 on the server: the Phone window, for full and admin logins where it's set up; texts and calls go only to numbers on the server's demo list, and nothing is kept (phone.py)"
+  },
+  {
+   "name": "Amazon SES and S3 (DAStastic sends for you)",
+   "url": "https://aws.amazon.com/ses/",
+   "what": "Job email sent for a person who can't connect their own mailbox, from \"<their name> via DAStastic\" through SES's SMTP door; the replies SES receives for the reply domain are scanned and written to an S3 bucket, which DAStastic reads every 5 minutes and files on the job",
+   "key": "Omnyra's AWS key for the mailer, sealed on the server (ops/ses_setup.py)",
+   "cost": "SES: $0.10 per 1,000 emails; S3: per GB stored and per request (AWS pricing pages, read 2026-11-28)",
+   "area": "n/a (one sending address; one reply bucket)",
+   "terms": "AWS Service Terms (November 23, 2026): SES may be suspended, or mail blocked, if use \"fails to comply with the AWS Acceptable Use Policy and these Terms\" (15.4), and AWS is not the CAN-SPAM \"sender\" (15.6); Customer Agreement (October 29, 2026): no reselling the Services, and \"You are responsible for End Users’ use of Your Content and the Services\"; the Acceptable Use Policy bars unsolicited mass email (read 2026-11-28)",
+   "status": "In DAStastic from 2026-11-08 on the server: DAStastic sends for you (sesmail.py); prospect first emails go this way only if the server's settings say so"
+  },
+  {
+   "name": "Sign in with Google (Google OAuth 2.0)",
+   "url": "https://developers.google.com/identity",
+   "what": "Sign-in with a Google account beside the password: Google's verified address for the person, matched to the login the admin linked it to",
+   "key": "OAuth client (a Google Cloud project's client ID and secret), on the server (ops/google_oauth_to_server.py)",
+   "cost": "Free",
+   "area": "n/a",
+   "terms": "Google API Services User Data Policy: \"All permission requests must accurately represent the identity of the application that seeks access to user data\"; \"All other transfers, uses, or sales of user data are prohibited\"; the Google APIs Terms bar sublicensing an API to a third party; scopes beyond openid, email and profile bring Google's verification and its cap for apps in testing (\"limited to up to 100 test users listed in the OAuth consent screen\") (read 2026-11-28)",
+   "status": "In DAStastic from 2026-11-08 on the server: Sign in with Google on the sign-in page, scopes openid, email and profile only (remote.py); a Google address signs in only as the login the admin linked it to, and passwords keep working"
+  },
+  {
+   "name": "Google Fonts (Urbanist)",
+   "url": "https://fonts.google.com/",
+   "what": "The Urbanist typeface every DAStastic page uses (the app, the phone app, the course, the release notes, the sign-in page)",
+   "key": "none",
+   "cost": "Free",
+   "area": "n/a",
+   "terms": "Each family carries its own licence (\"Each font family directory contains the appropriate license file for the fonts in that directory\"); under the SIL Open Font License the fonts \"can be bundled, embedded, redistributed and/or sold with any software\" but not sold by themselves; each request to the Fonts API carries the visitor's IP address and browser headers (Google's FAQ, from a search excerpt) (google/fonts and the OFL, read 2026-11-28)",
+   "status": "In DAStastic: each page's browser asks fonts.googleapis.com for Urbanist (static/theme/skins.js and the pages' own links); the system font shows until it arrives, and offline. Not self-hosted"
+  },
+  {
+   "name": "GitHub (Pages and the Artemis release API)",
+   "url": "https://github.com/",
+   "what": "GitHub Pages hosts, from a public repository, the phone app, the full web version (the sold build), the state field packs, the FCC grantee pack and kit.json; each copy reads kit.json and the site's service worker to say when a newer kit or web version is out, and takes the FCC grantee list from the site's pack when it is newer; GitHub's API names the latest Artemis-Database release, downloaded from GitHub",
+   "key": "none to read releases (publishing uses the repository owner's GitHub sign-in)",
+   "cost": "Free (a Pages site: up to 1 GB, a soft 100 GB a month of bandwidth)",
+   "area": "n/a",
+   "terms": "GitHub Pages is \"not intended for or allowed to be used as a free web-hosting service to run your online business\", nor for a site \"primarily directed at either facilitating commercial transactions or providing commercial software as a service (SaaS)\"; \"Published GitHub Pages sites may be no larger than 1 GB\" (Pages limits); a public repository lets others view and fork its content, and GitHub's licence covers AI training on hosted content (Terms of Service, effective April 27, 2026) (read 2026-11-28)",
+   "status": "In DAStastic: from 2026-10-27 phone/publish.py builds and commits the phone app, the web version and the state field packs (about 480 MB on 11/7) to the public Pages repository, pushed by hand (kit/build_kit.py adds kit.json and phone/state_packs.py the grantee pack); copies read kit.json and sw.js there (kitupdate.py) and the grantee pack (fccid.py); the Artemis updater (personal build only) reads the latest release through api.github.com and downloads it"
+  },
+  {
+   "name": "US IMSI Administrator HNI list (iconectiv)",
+   "url": "https://imsiadmin.com/assignments/hni/",
+   "what": "Every US mobile network code (HNI = MCC + MNC) and who holds it, so a cell's carrier has a name where DAStastic's own brand list has none",
+   "key": "none",
+   "cost": "Free",
+   "area": "US codes (MCC 310 to 316)",
+   "terms": "No terms of use, licence or download on the page (\"© 2026 IMSI Admin\"; 558 codes listed); a public list of facts: credit the IMSI Administrator (iconectiv) (HNI Assignments page, read 2026-11-28). Use in sold copies: unclear",
+   "status": "In DAStastic from 2026-11-07: static/research/hni.json (377 codes from iconectiv's HNI Assignments PDF, read 2026-11-07 by tools/build_hni.py, run by hand) names a cell's carrier in cells.py and the walk test; in every build"
+  },
+  {
+   "name": "Google Public DNS (dns.google, DNS over HTTPS)",
+   "url": "https://developers.google.com/speed/public-dns",
+   "what": "The MX records of a mailbox's own domain, to guess its mail host when a person connects a mailbox",
+   "key": "none",
+   "cost": "Free",
+   "area": "By domain",
+   "terms": "\"By using the Google Public DNS service and its APIs, you consent to be bound by the Google APIs Terms of Service\" (Terms of Service, last modified June 24, 2020); \"Temporary logs are the only logs that store both your IP address and your DNS query\", and they are \"subject to our deletion processes within 24-48 hours\" (Your Privacy); no rate limit or commercial clause stated (read 2026-11-28)",
+   "status": "In DAStastic from 2026-11-04: connecting a mailbox at a company's own domain looks up its MX records here first (mailbox.py); only the domain is sent"
+  },
+  {
+   "name": "Cloudflare 1.1.1.1 (DNS over HTTPS)",
+   "url": "https://developers.cloudflare.com/1.1.1.1/",
+   "what": "The same MX look-up when dns.google doesn't answer; and the online check's fallback when data.fcc.gov doesn't answer",
+   "key": "none",
+   "cost": "Free",
+   "area": "By domain",
+   "terms": "No terms of use named: \"The 1.1.1.1 public DNS resolver is governed by our Privacy Policy\"; \"A Public Resolver user's IP address (referred to as the client or source IP address) will not be stored in non-volatile storage\", and Cloudflare deletes the resolver logs \"within 25 hours\"; commercial use and rate limits not addressed (1.1.1.1 Public DNS Resolver page, last updated March 27, 2024, read 2026-11-28)",
+   "status": "In DAStastic: from 2026-11-04 mailbox.py's MX look-up falls back to cloudflare-dns.com; updater.check_online opens and closes a connection to 1.1.1.1 port 443 when data.fcc.gov doesn't answer"
+  }
+ ]
+}

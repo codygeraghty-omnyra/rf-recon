@@ -1,0 +1,42 @@
+{
+ "build": "sold",
+ "left_out": {
+  "wigle": "WiGLE's terms allow personal, research or educational use only, and no redistribution.",
+  "repeaterbook": "RepeaterBook is for personal use, and its policy discourages tools that mix it with other data.",
+  "wspr": "wspr.live is non-commercial.",
+  "sigwiki": "The Signal Identification Wiki grants no licence to reuse its content (its Copyrights page, read 2026-11-02): its owners agree first.",
+  "artemis": "Artemis's database is Signal Identification Wiki content.",
+  "aisstream": "aisstream.io publishes no terms.",
+  "radioid": "RadioID.net's terms need its approval for commercial products.",
+  "pskreporter": "PSKReporter publishes no licence for third-party or commercial use: a person asks first.",
+  "ttn": "The Things Network publishes no licence for third-party or commercial use: a person asks first.",
+  "helium": "Helium's Entity API publishes no licence for third-party or commercial use: a person asks first.",
+  "meshtastic": "Meshtastic's map (meshmap.net) publishes no licence for third-party or commercial use: a person asks first.",
+  "osm_tiles": "OpenStreetMap's own map tiles are for light, non-commercial use; a product sold to others uses other maps.",
+  "esri_imagery": "Esri's World Imagery isn't licensed for a product sold to others without an Esri licence; its maps are USGS.",
+  "osm_towers": "OpenStreetMap's towers (ODbL) fused with the crowd's carrier cells (OpenCelliD, CC BY-SA 4.0) wait for counsel to rule on mixing the two licences: the personal build only until then."
+ },
+ "personal_only": {
+  "wigle": "WiGLE's terms allow personal, research or educational use only, and no redistribution.",
+  "repeaterbook": "RepeaterBook is for personal use, and its policy discourages tools that mix it with other data.",
+  "wspr": "wspr.live is non-commercial.",
+  "sigwiki": "The Signal Identification Wiki grants no licence to reuse its content (its Copyrights page, read 2026-11-02): its owners agree first.",
+  "artemis": "Artemis's database is Signal Identification Wiki content.",
+  "aisstream": "aisstream.io publishes no terms.",
+  "radioid": "RadioID.net's terms need its approval for commercial products.",
+  "pskreporter": "PSKReporter publishes no licence for third-party or commercial use: a person asks first.",
+  "ttn": "The Things Network publishes no licence for third-party or commercial use: a person asks first.",
+  "helium": "Helium's Entity API publishes no licence for third-party or commercial use: a person asks first.",
+  "meshtastic": "Meshtastic's map (meshmap.net) publishes no licence for third-party or commercial use: a person asks first.",
+  "osm_tiles": "OpenStreetMap's own map tiles are for light, non-commercial use; a product sold to others uses other maps.",
+  "esri_imagery": "Esri's World Imagery isn't licensed for a product sold to others without an Esri licence; its maps are USGS.",
+  "osm_towers": "OpenStreetMap's towers (ODbL) fused with the crowd's carrier cells (OpenCelliD, CC BY-SA 4.0) wait for counsel to rule on mixing the two licences: the personal build only until then."
+ },
+ "notices": {
+  "fcc": "This product uses the FCC Data API but is not endorsed or certified by the FCC.",
+  "opencellid": "Cell tower data: OpenCelliD Project, licensed under CC BY-SA 4.0 (opencellid.org).",
+  "osm": "Building outlines and street maps: \u00a9 OpenStreetMap contributors (ODbL, openstreetmap.org/copyright).",
+  "overture": "Building outlines: \u00a9 OpenStreetMap contributors, Overture Maps Foundation (ODbL)."
+ },
+ "commit": null
+}
